@@ -1,0 +1,31 @@
+1_deploy_energy_trade.js
+========================
+
+   Deploying 'EnergyTrade'
+   -----------------------
+   > transaction hash:    0x689721f205fcdeb0056bdca19e7a5833c8e4caf5554b5c642de321e3af80cb98
+   > Blocks: 2            Seconds: 
+477
+   > contract address:    0x725421432b7886ABc8f4Dc3e331801e85c5d48aA  
+   > block number:        10467830 
+   > block timestamp:     1773807744
+   > account:             0xe278862745035b8b333D80Df7CBE798c4B84C174  
+   > balance:             0.04892681999570728
+   > gas used:            429272 (0x68cd8)
+   > gas price:           2.50000001 gwei
+   > value sent:          0 ETH    
+   > total cost:          0.00107318000429272 ETH
+
+   Pausing for 2 confirmations...  
+
+   ------------------------------- 
+   > confirmation number: 1 (block: 10467832)
+   > confirmation number: 2 (block: 10467833)
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.00107318000429272 ETH
+
+Summary
+=======
+> Total deployments:   1
+> Final cost:          0.00107318000429272 ETH
